@@ -1,0 +1,25 @@
+{
+  "name": "erp-system-backend",
+  "version": "1.0.0",
+  "description": "Backend API for AI-Powered ERP System",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "migrate:sqlite": "node src/scripts/import-sqlite.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.11.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "erp-system-workspace": "file:..",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  }
+}
